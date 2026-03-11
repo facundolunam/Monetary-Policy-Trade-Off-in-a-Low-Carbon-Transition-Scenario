@@ -1,0 +1,93 @@
+Starting Dynare (version 6.1).
+Calling Dynare with arguments: none
+Starting preprocessing of the model file ...
+Substitution of endo lags >= 2: added 7 auxiliary variables and equations.
+Substitution of exo lags: added 8 auxiliary variables and equations.
+Found 73 equation(s).
+Evaluating expressions...
+Computing static model derivatives (order 1).
+Normalizing the static model...
+Finding the optimal block decomposition of the static model...
+8 block(s) found:
+  7 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 46 equation(s)
+                                 and 46 feedback variable(s).
+Computing dynamic model derivatives (order 2).
+Normalizing the dynamic model...
+Finding the optimal block decomposition of the dynamic model...
+4 block(s) found:
+  3 recursive block(s) and 1 simultaneous block(s).
+  the largest simultaneous block has 48 equation(s)
+                                 and 45 feedback variable(s).
+Preprocessing completed.
+Preprocessing time: 0h00m00s.
+
+STEADY-STATE RESULTS:
+
+V                 		 0.454251
+CE                		 1214.34
+c                 		 0.617942
+rkG               		 0.035
+rkB               		 0.035
+wB                		 1.69586
+wG                		 0.847931
+L                 		 0.307434
+Lb                		 0.274978
+Lg                		 0.137489
+y                 		 1.04959
+k                 		 8.20292
+kB                		 6.56234
+kG                		 1.64058
+qG                		 1
+qB                		 1
+i                 		 0.205073
+iG                		 0.0410146
+iB                		 0.164058
+r                 		 1.01002
+pI                		 0.833333
+pi                		 1.005
+yB                		 0.777952
+yG                		 0.309445
+pG                		 0.562302
+pB                		 0.900641
+n                 		 1.36715
+nu                		 5.6506
+lev               		 6
+levG              		 1.2
+spB               		 0.005
+spG               		 0.005
+spGB              		 0
+rB                		 1.01
+rG                		 1.01
+b                 		 8.20292
+bG                		 1.64058
+bB                		 6.56234
+A                 		 0.993103
+X                 		 1601.83
+e                 		 0.622935
+a                 		 1
+r_temp            		 1.01002
+rGE               		 1.01
+rBE               		 1.01
+levB              		 4.8
+ab                		 0.275779
+Z                 		 0.000912347
+M                 		 0.995025
+sg                		 0.2
+skG               		 0.2
+y_gap             		 0
+dr                		 0
+L_CB              		 0
+D                 		 6.83577
+tau_end           		 0.01
+mp                		 0
+pidev             		 0
+
+MODEL_DIAGNOSTICS: The Jacobian of the static model contains imaginary parts. The problem arises from: 
+
+
+
+MODEL_DIAGNOSTICS:   The problem most often occurs, because a variable with
+MODEL_DIAGNOSTICS:   exponent smaller than 1 has been initialized to 0. Taking the derivative
+MODEL_DIAGNOSTICS:   and evaluating it at the steady state then results in a division by 0.
+MODEL_DIAGNOSTICS:   If you are using model-local variables (# operator), check their values as well.

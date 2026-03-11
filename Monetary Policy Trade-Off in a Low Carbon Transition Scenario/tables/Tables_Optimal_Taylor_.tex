@@ -1,0 +1,71 @@
+%% ============================================================================
+%% TABLE 1: OPTIMAL TAYLOR RULE PARAMETERS (STANDARD vs AUGMENTED)
+%% ============================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Optimal Taylor Rule Parameters: Standard ($\phi_e=0$) vs Emissions-Augmented ($\phi_e$ free)}
+\label{tab:optimal_params_std_aug}
+\begin{threeparttable}
+\small
+\begin{tabular}{llcccl}
+\toprule
+Method & Criterion & $\phi_\pi$ & $\phi_y$ & $\phi_e$ & Objective \\
+\midrule
+\multicolumn{6}{l}{\textit{Panel A: OSR (Order=1, Unconditional Variance)}} \\
+\addlinespace
+OSR ($L_{CB}$) & Standard & 1.14 & 0.11 & --- & $\text{Var}=0.0026$ \\
+OSR ($L_{CB}$) & Augmented & 1.15 & 0.11 & 0.014 & $\text{Var}=0.0023$ \\
+\addlinespace
+\midrule
+\multicolumn{6}{l}{\textit{Panel B: GIRF (Order=2, Surprise Shock $\varepsilon_\tau$)}} \\
+\addlinespace
+GIRF & Standard Taylor (Max Welfare; $\phi_e=0$) & 1.10 & 0.07 & 0.000 & $\text{CE}=-10.589\%$ \\
+GIRF & Standard Taylor (Min CB Loss; $\phi_e=0$) & 1.10 & 0.07 & 0.000 & $L_{CB}=2.797e-04$ \\
+GIRF & Augmented (Max Welfare) & 1.50 & 0.00 & \textbf{0.100} & $\text{CE}=-8.106\%$ \\
+GIRF & Augmented (Min CB Loss) & 1.50 & 0.00 & 0.025 & $L_{CB}=7.983e-05$ \\
+\addlinespace
+\midrule
+\multicolumn{6}{l}{\textit{Panel C: GIRF (Order=2, Anticipated Shock $\varepsilon_\tau^{news}$)}} \\
+\addlinespace
+GIRF & Standard Taylor (Max Welfare; $\phi_e=0$) & 1.10 & 0.07 & 0.000 & $\text{CE}=-10.563\%$ \\
+GIRF & Standard Taylor (Min CB Loss; $\phi_e=0$) & 1.10 & 0.07 & 0.000 & $L_{CB}=2.776e-04$ \\
+GIRF & Augmented (Max Welfare) & 1.20 & 0.00 & \textbf{0.050} & $\text{CE}=-9.103\%$ \\
+GIRF & Augmented (Min CB Loss) & 1.35 & 0.00 & 0.025 & $L_{CB}=9.516e-05$ \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\footnotesize
+\item \textit{Notes:} Standard Taylor rules restrict $\phi_e=0$ and select parameters within that subset of the grid. Augmented rules allow $\phi_e$ to vary. OSR minimizes the unconditional variance of $L_{CB}=\text{pidev}^2 + 1.042\,y_{gap}^2 + 0.077\,dr^2$ (order=1). GIRF metrics are computed under order=2 pruned simulation.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+
+%% ============================================================================
+%% TABLE 2: GAINS/LOSSES OF AUGMENTED RELATIVE TO STANDARD
+%% ============================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Gains/Losses of Emissions-Augmented Rule Relative to Standard Rule Benchmarks ($\phi_e=0$)}
+\label{tab:gains_std_vs_aug}
+\begin{threeparttable}
+\small
+\begin{tabular}{lccc|ccc}
+\toprule
+& \multicolumn{3}{c|}{Surprise Shock ($\varepsilon_\tau$)} & \multicolumn{3}{c}{Anticipated Shock ($\varepsilon_\tau^{news}$)} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Comparison & $\Delta$CE (pp) & $\Delta L_{CB}$ (\%) & $\Delta e$ (\%) & $\Delta$CE (pp) & $\Delta L_{CB}$ (\%) & $\Delta e$ (\%) \\
+\midrule
+Aug (Max Welfare) vs Std (Max Welfare) & 2.484 & -1334.24 & -2.9 & 1.459 & -362.49 & -1.9 \\
+Aug (Min $L_{CB}$) vs Std (Min $L_{CB}$) & 0.757 & 71.46 & -0.4 & 0.603 & 65.72 & -0.4 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\footnotesize
+\item \textit{Notes:} $\Delta$CE is the difference in welfare (consumption-equivalent) in percentage points. $\Delta L_{CB}$ is the percent reduction in discounted CB loss (positive values indicate improvement). $\Delta e$ is the percent change in emissions reduction computed as $(|\sum e_{aug}|/|\sum e_{std}|-1)\times 100$ (positive means larger reductions).
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
