@@ -70,28 +70,16 @@ The model features:
 
 The central bank follows a Taylor-type rule with optional emissions augmentation:
 
-$$r_t = r_{ss} \left(\frac{\pi_t}{\bar{\pi}}\right)^{\phi_\pi} \left(\frac{Y_t}{\bar{Y}}\right)^{\phi_y} \left(\frac{e_t}{\bar{e}}\right)^{\phi_e}$$
+$$r_t = r_{ss} \left(\frac{\pi_t}{\bar{\pi}}\right)^{\phi_\pi} \left(\frac{Y_t}{\bar{Y}}\right)^{\phi_y} \left(\frac{e_{t-1}}{e_{t-2}}\right)^{\phi_e}$$
 
 where $\phi_e = 0$ nests the standard rule.
 
 ## Computational Notes
 
-- The baseline model is solved using a **third-order perturbation** to capture the effects of volatility shocks and risk premia under Epstein-Zin preferences.
+- The baseline model is solved using a **second-order perturbation** to capture the effects of precautionary savings and risk premia under Epstein-Zin preferences.
 - **Optimal Simple Rules (OSR)** are computed by searching over the Taylor rule parameter space to maximize household welfare (certainty equivalent consumption) or minimize a central bank loss function.
-- **Generalized Impulse Response Functions (GIRFs)** are used for the perfect foresight anticipated shock scenario.
+- **Generalized Impulse Response Functions (GIRFs)** 2000 MC simulations.
 - Computation time varies by specification. The full replication (all robustness checks) may take several hours depending on hardware.
-
-## Citation
-
-```bibtex
-@phdthesis{lunamallea2026,
-  title   = {Essays on the Economic Effects of Climate Change Risks},
-  author  = {Luna Mallea, Roberto Facundo},
-  year    = {2026},
-  school  = {Rutgers, The State University of New Jersey},
-  type    = {{PhD} Dissertation}
-}
-```
 
 ## Contact
 
