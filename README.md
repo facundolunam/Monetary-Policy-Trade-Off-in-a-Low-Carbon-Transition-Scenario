@@ -66,7 +66,7 @@ The model features:
 - **Gertler-Karadi financial intermediaries** with an agency friction and endogenous leverage constraints
 - **Endogenous emissions and abatement** with Nordhaus-type climate damage functions
 - **Rotemberg price adjustment costs** for nominal rigidities
-- **Carbon tax** modeled as an AR(1) process with both surprise and anticipated implementation paths
+- **Carbon tax** modeled as a persistent AR(1) process with both surprise and anticipated implementation paths
 
 The central bank follows a Taylor-type rule with optional emissions augmentation:
 
