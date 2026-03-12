@@ -24,32 +24,6 @@ run('Master.m')
 
 This script sequentially executes all model calibrations, simulations, and figure/table generation.
 
-## Repository Structure
-
-```
-├── Master.m                    # Main replication script — run this
-├── model/
-│   ├── baseline.mod            # Baseline E-DSGE model (Dynare .mod file)
-│   ├── no_frictions.mod        # Model without financial frictions
-│   └── crra.mod                # Model with CRRA preferences
-├── calibration/
-│   ├── params_baseline.m       # Baseline calibration parameters
-│   ├── params_robustness.m     # Robustness check parameterizations
-│   └── steady_state.m          # Steady-state computation
-├── simulations/
-│   ├── surprise_shock.m        # Surprise carbon tax shock simulations
-│   ├── anticipated_shock.m     # Anticipated (gradual) carbon tax simulations
-│   ├── osr_standard.m          # Optimal simple rule — standard Taylor rule
-│   ├── osr_augmented.m         # Optimal simple rule — emissions-augmented
-│   └── robustness/             # Robustness checks (risk aversion, IES, shock size)
-├── figures/
-│   └── ...                     # Generated figures (output)
-├── tables/
-│   └── ...                     # Generated tables (output)
-└── README.md
-```
-
-> **Note:** Adjust the directory structure above to match your actual file organization. The names listed are illustrative.
 
 ## Main Results
 
@@ -121,7 +95,7 @@ where $\phi_e = 0$ nests the standard rule.
 
 ## Contact
 
-Roberto Facundo Luna Mallea — [facundolunam.github.io](https://facundolunam.github.io)
+Facundo Luna Mallea — [facundolunam.github.io](https://facundolunam.github.io)
 
 ---
 
